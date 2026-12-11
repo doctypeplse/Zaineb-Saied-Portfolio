@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "zaineb-saied-portfolio",
+  "name": "welcome-to",
   "compatibility_date": "2026-11-09",
   "assets": {
     "directory": "./out"
